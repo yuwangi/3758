@@ -1,0 +1,13 @@
+services:
+  backend:
+    build: ./backend
+    container_name: lm3758-backend
+    environment:
+      PYTHONUNBUFFERED: "1"
+    ports:
+      - "8207:8000"
+    volumes:
+      - ./data:/data
+
+volumes:
+  data:
